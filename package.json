@@ -1,0 +1,14 @@
+{
+  "name": "vedic-ai-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "description": "VEDIC AI - Your Personal AI Astrologer",
+  "scripts": {
+    "init:db": "backend\\.venv\\Scripts\\python.exe backend\\run.py init-db",
+    "bootstrap:admin": "backend\\.venv\\Scripts\\python.exe backend\\run.py bootstrap-superadmin",
+    "dev:backend": "backend\\.venv\\Scripts\\python.exe backend\\run.py serve --reload",
+    "dev:frontend": "npm.cmd --prefix frontend run dev",
+    "build:frontend": "npm.cmd --prefix frontend run build",
+    "test:backend": "backend\\.venv\\Scripts\\python.exe -m pytest backend\\tests -v"
+  }
+}
